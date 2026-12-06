@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Matching Report</title>
+    <style>
+        * { box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; 
+               line-height: 1.6; color: #1a1a2e; max-width: 1400px; margin: 0 auto; padding: 20px; }
+        h1 { color: #0f3460; border-bottom: 3px solid #e94560; padding-bottom: 10px; }
+        h2 { color: #16213e; margin-top: 40px; }
+        h3 { color: #1a1a2e; }
+        .summary-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
+                         gap: 20px; margin: 20px 0; }
+        .summary-card { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
+                         color: white; padding: 20px; border-radius: 12px; 
+                         box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        .summary-card.warning { background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); }
+        .summary-card.danger { background: linear-gradient(135deg, #ee0979 0%, #ff6a00 100%); }
+        .summary-value { font-size: 2.5em; font-weight: 700; }
+        .summary-label { font-size: 0.9em; opacity: 0.9; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.9em; }
+        th, td { padding: 12px; text-align: left; border-bottom: 1px solid #e0e0e0; }
+        th { background: #0f3460; color: white; position: sticky; top: 0; }
+        tr:hover { background: #f8f9fa; }
+        .status-matched { color: #27ae60; font-weight: 600; }
+        .status-ambiguous { color: #f39c12; font-weight: 600; }
+        .status-unmatched { color: #e74c3c; font-weight: 600; }
+        .status-error { color: #8e44ad; font-weight: 600; }
+        .quality-excellent { background: #d4edda; color: #155724; padding: 4px 8px; border-radius: 4px; }
+        .quality-good { background: #d1ecf1; color: #0c5460; padding: 4px 8px; border-radius: 4px; }
+        .quality-fair { background: #fff3cd; color: #856404; padding: 4px 8px; border-radius: 4px; }
+        .quality-poor { background: #f8d7da; color: #721c24; padding: 4px 8px; border-radius: 4px; }
+        .score-bar { background: #e0e0e0; border-radius: 10px; overflow: hidden; height: 20px; }
+        .score-fill { height: 100%; background: linear-gradient(90deg, #e74c3c, #f39c12, #27ae60); 
+                       transition: width 0.3s; }
+        .section { margin-bottom: 40px; }
+        .meta { color: #666; font-size: 0.85em; margin-bottom: 30px; }
+        .badge { display: inline-block; padding: 2px 8px; border-radius: 12px; font-size: 0.75em; font-weight: 600; }
+        .badge-matched { background: #d4edda; color: #155724; }
+        .badge-ambiguous { background: #fff3cd; color: #856404; }
+        .badge-unmatched { background: #f8d7da; color: #721c24; }
+    </style>
+</head>
+<body>
+    <h1>📊 Product Matching & Update Report</h1>
+    <div class="meta">Generated: 2026-12-06 18:08:25 | Version 2.0</div>
+
+    <div class="summary-grid">
+        <div class="summary-card">
+            <div class="summary-value">9</div>
+            <div class="summary-label">Total Farmer Products</div>
+        </div>
+        <div class="summary-card">
+            <div class="summary-value">4</div>
+            <div class="summary-label">✅ Matched</div>
+        </div>
+        <div class="summary-card warning">
+            <div class="summary-value">1</div>
+            <div class="summary-label">⚠️ Ambiguous (Review)</div>
+        </div>
+        <div class="summary-card danger">
+            <div class="summary-value">4</div>
+            <div class="summary-label">❌ Unmatched</div>
+        </div>
+        <div class="summary-card">
+            <div class="summary-value">3</div>
+            <div class="summary-label">📝 Updates Applied</div>
+        </div>
+    </div>
+
+    
+        <div class="section">
+            <h2>✅ Matched Products (4)</h2>
+            <table>
+                <thead><tr>
+                    <th>Farmer Product</th><th>Category</th><th>Sale Price / MRP</th>
+                    <th>Delivered Qty</th><th>Item Code</th>
+                    <th>Matched Catalogue Product</th><th>Status</th>
+                    <th>Quality</th><th>Score</th>
+                </tr></thead>
+                <tbody>
+            <tr>
+                <td>Palak</td>
+                <td>Leafy Vegetables</td>
+                <td>₹29 / ₹30</td>
+                <td>45.0 Bundle</td>
+                <td>22004</td>
+                <td>Palak / Spinach - Natural - -</td>
+                <td><span class="badge badge-matched">MATCHED</span></td>
+                <td><span class="quality-good">GOOD</span></td>
+                <td>
+                    <div class="score-bar"><div class="score-fill" style="width: 74.83333333333334%"></div></div>
+                    74.8%
+                </td>
+            </tr>
+            <tr>
+                <td>Yellow Capsicum</td>
+                <td>Vegetables</td>
+                <td>₹55 / ₹55</td>
+                <td>2.0 kg</td>
+                <td>22014</td>
+                <td>Yellow Capsicum - Natural - ढाई सौ ग्राम</td>
+                <td><span class="badge badge-matched">MATCHED</span></td>
+                <td><span class="quality-excellent">EXCELLENT</span></td>
+                <td>
+                    <div class="score-bar"><div class="score-fill" style="width: 100.0%"></div></div>
+                    100.0%
+                </td>
+            </tr>
+            <tr>
+                <td>Raw Banana</td>
+                <td>Vegetables</td>
+                <td>₹21 / ₹25</td>
+                <td>4.0 Piece</td>
+                <td>22020</td>
+                <td>Raw Banana (For Curry) - Natural - एक</td>
+                <td><span class="badge badge-matched">MATCHED</span></td>
+                <td><span class="quality-good">GOOD</span></td>
+                <td>
+                    <div class="score-bar"><div class="score-fill" style="width: 78.4073275862069%"></div></div>
+                    78.4%
+                </td>
+            </tr>
+            <tr>
+                <td>Papaya</td>
+                <td>Fruits</td>
+                <td>₹55 / ₹55</td>
+                <td>5.0 kg</td>
+                <td>22016</td>
+                <td>Papaya - 950 - 1050 gm</td>
+                <td><span class="badge badge-matched">MATCHED</span></td>
+                <td><span class="quality-good">GOOD</span></td>
+                <td>
+                    <div class="score-bar"><div class="score-fill" style="width: 76.73809523809524%"></div></div>
+                    76.7%
+                </td>
+            </tr></tbody>
+            </table>
+        </div>
+    
+        <div class="section">
+            <h2>⚠️ Ambiguous Matches - Manual Review Required (1)</h2>
+            <table>
+                <thead><tr>
+                    <th>Farmer Product</th><th>Category</th><th>Rank</th>
+                    <th>Item Code</th><th>Candidate Product</th>
+                    <th>Quality</th><th>Score</th>
+                </tr></thead>
+                <tbody>
+                <tr>
+                    <td>Rose Apple</td>
+                    <td>Fruits</td>
+                    <td>#1</td>
+                    <td>22000</td>
+                    <td>Rose Apple/Panneer - Natural - आधा किलो</td>
+                    <td><span class="quality-good">GOOD</span></td>
+                    <td>
+                        <div class="score-bar"><div class="score-fill" style="width: 83.28268251273346%"></div></div>
+                        83.3%
+                    </td>
+                </tr>
+                <tr>
+                    <td>Rose Apple</td>
+                    <td>Fruits</td>
+                    <td>#2</td>
+                    <td>22001</td>
+                    <td>Rose Apple/Panneer - Natural - एक किलो</td>
+                    <td><span class="quality-good">GOOD</span></td>
+                    <td>
+                        <div class="score-bar"><div class="score-fill" style="width: 83.28268251273346%"></div></div>
+                        83.3%
+                    </td>
+                </tr>
+                <tr>
+                    <td>Rose Apple</td>
+                    <td>Fruits</td>
+                    <td>#3</td>
+                    <td>22003</td>
+                    <td>Water Apple - Natural - Red</td>
+                    <td><span class="quality-fair">FAIR</span></td>
+                    <td>
+                        <div class="score-bar"><div class="score-fill" style="width: 58.61911764705883%"></div></div>
+                        58.6%
+                    </td>
+                </tr>
+                <tr>
+                    <td>Rose Apple</td>
+                    <td>Fruits</td>
+                    <td>#4</td>
+                    <td>SUDH1761831140340</td>
+                    <td>Golden Delicious Apple - आधा किलो</td>
+                    <td><span class="quality-poor">POOR</span></td>
+                    <td>
+                        <div class="score-bar"><div class="score-fill" style="width: 44.24368131868132%"></div></div>
+                        44.2%
+                    </td>
+                </tr>
+                <tr>
+                    <td>Rose Apple</td>
+                    <td>Fruits</td>
+                    <td>#5</td>
+                    <td>SUDH1761831197766</td>
+                    <td>Golden Delicious Apple - एक किलो</td>
+                    <td><span class="quality-poor">POOR</span></td>
+                    <td>
+                        <div class="score-bar"><div class="score-fill" style="width: 44.24368131868132%"></div></div>
+                        44.2%
+                    </td>
+                </tr></tbody>
+            </table>
+        </div>
+    
+        <div class="section">
+            <h2>❌ Unmatched Products (4)</h2>
+            <table>
+                <thead><tr>
+                    <th>Farmer Product</th><th>Category</th><th>Sale Price</th>
+                    <th>MRP</th><th>Delivered Qty</th><th>Action Required</th>
+                </tr></thead>
+                <tbody>
+            <tr>
+                <td>Cauliflower, 1 pc</td>
+                <td>Vegetables</td>
+                <td>₹55</td>
+                <td>₹55</td>
+                <td>4.0 Piece</td>
+                <td>Add to catalogue or verify name</td>
+            </tr>
+            <tr>
+                <td>Lettuce Green</td>
+                <td>Salads</td>
+                <td>₹45</td>
+                <td>₹45</td>
+                <td>2.0 Bundle</td>
+                <td>Add to catalogue or verify name</td>
+            </tr>
+            <tr>
+                <td>Mint Leaves</td>
+                <td>Leafy Vegetables</td>
+                <td>₹35</td>
+                <td>₹35</td>
+                <td>2.0 Bundle</td>
+                <td>Add to catalogue or verify name</td>
+            </tr>
+            <tr>
+                <td>Beetroot Ooty</td>
+                <td>Vegetables</td>
+                <td>₹59</td>
+                <td>₹60</td>
+                <td>1.5 kg</td>
+                <td>Add to catalogue or verify name</td>
+            </tr></tbody>
+            </table>
+        </div>
+    
+        <div class="section">
+            <h2>📝 Audit Trail - Updates Applied (3)</h2>
+            <table>
+                <thead><tr>
+                    <th>Item Code</th><th>Time</th><th>Field</th>
+                    <th>Old Value</th><th>New Value</th>
+                </tr></thead>
+                <tbody>
+                <tr>
+                    <td>22004</td>
+                    <td>18:08:25</td>
+                    <td><strong>stock</strong></td>
+                    <td>1080</td>
+                    <td>1125</td>
+                </tr>
+                <tr>
+                    <td>22014</td>
+                    <td>18:08:25</td>
+                    <td><strong>stock</strong></td>
+                    <td>4000</td>
+                    <td>6000</td>
+                </tr>
+                <tr>
+                    <td>22020</td>
+                    <td>18:08:25</td>
+                    <td><strong>stock</strong></td>
+                    <td>9</td>
+                    <td>13</td>
+                </tr></tbody>
+            </table>
+        </div>
+</body>
+</html>

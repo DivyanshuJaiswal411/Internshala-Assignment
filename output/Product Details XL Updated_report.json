@@ -1,0 +1,522 @@
+{
+  "metadata": {
+    "generated_at": "2026-12-06T18:11:08.989744",
+    "version": "2.0",
+    "generator": "ProductUpdater-JSON"
+  },
+  "summary": {
+    "total_farmer_products": 9,
+    "matched": 4,
+    "ambiguous": 1,
+    "unmatched": 4,
+    "errors": 0,
+    "total_updates_applied": 3,
+    "fields_updated": {
+      "price": 0,
+      "mrp": 0,
+      "stock": 3
+    }
+  },
+  "matches": [
+    {
+      "farmer_product": {
+        "name": "Cauliflower, 1 pc",
+        "category": "Vegetables",
+        "sale_price": 55.0,
+        "mrp": 55.0,
+        "delivered_qty": 4.0,
+        "unit": "Piece"
+      },
+      "status": "unmatched",
+      "match_quality": "poor",
+      "matched_product": {
+        "item_code": "22005",
+        "parent_name": "Banana Flower",
+        "child_name": "",
+        "category": "Veggies & Fruits",
+        "sub_category": "Vegetables",
+        "scores": {
+          "jaccard": 0.0,
+          "sequence": 0.5833333333333334,
+          "substring": false,
+          "category_bonus": 0.05,
+          "combined": 0.39166666666666666
+        }
+      },
+      "alternatives": [
+        {
+          "item_code": "SUDH1711430644834",
+          "parent_name": "Multi Flora Honey",
+          "child_name": "",
+          "combined_score": 0.3045652173913044
+        },
+        {
+          "item_code": "SUDH1711254769",
+          "parent_name": "Multi Flora Honey",
+          "child_name": "",
+          "combined_score": 0.3045652173913044
+        },
+        {
+          "item_code": "SUDH1711254770",
+          "parent_name": "Multi Flora Honey",
+          "child_name": "",
+          "combined_score": 0.3045652173913044
+        },
+        {
+          "item_code": "SUDH1744103658",
+          "parent_name": "Safflower Oil (कुसुम तेल) - Cold Press",
+          "child_name": "एक लीटर",
+          "combined_score": 0.2937783357245337
+        }
+      ]
+    },
+    {
+      "farmer_product": {
+        "name": "Palak",
+        "category": "Leafy Vegetables",
+        "sale_price": 29.0,
+        "mrp": 30.0,
+        "delivered_qty": 45.0,
+        "unit": "Bundle"
+      },
+      "status": "matched",
+      "match_quality": "good",
+      "matched_product": {
+        "item_code": "22004",
+        "parent_name": "Palak / Spinach - Natural",
+        "child_name": "-",
+        "category": "Veggies & Fruits",
+        "sub_category": "Leafy Vegetables",
+        "scores": {
+          "jaccard": 0.5,
+          "sequence": 0.5555555555555556,
+          "substring": true,
+          "category_bonus": 0.05,
+          "combined": 0.7483333333333334
+        }
+      },
+      "alternatives": [
+        {
+          "item_code": "SUDH1768143579750",
+          "parent_name": "Millet Pasta (with Masala)",
+          "child_name": "Kodo",
+          "combined_score": 0.3241786833855799
+        },
+        {
+          "item_code": "SUDH1685868769",
+          "parent_name": "A2 Milk Kalaakand - (Rs25 refund on glass jar return)",
+          "child_name": "-",
+          "combined_score": 0.31787301587301586
+        },
+        {
+          "item_code": "SUDH1725784072052",
+          "parent_name": "Garam Masala",
+          "child_name": "सौ ग्राम",
+          "combined_score": 0.3122680995475113
+        },
+        {
+          "item_code": "SUDH1727080033",
+          "parent_name": "Millet Noodles (with Masala)",
+          "child_name": "kodo",
+          "combined_score": 0.30270967741935484
+        }
+      ]
+    },
+    {
+      "farmer_product": {
+        "name": "Yellow Capsicum",
+        "category": "Vegetables",
+        "sale_price": 55.0,
+        "mrp": 55.0,
+        "delivered_qty": 2.0,
+        "unit": "kg"
+      },
+      "status": "matched",
+      "match_quality": "excellent",
+      "matched_product": {
+        "item_code": "22014",
+        "parent_name": "Yellow Capsicum - Natural",
+        "child_name": "ढाई सौ ग्राम",
+        "category": "Veggies & Fruits",
+        "sub_category": "Salads",
+        "scores": {
+          "jaccard": 1.0,
+          "sequence": 1.0,
+          "substring": true,
+          "category_bonus": 0.0,
+          "combined": 1.0
+        }
+      },
+      "alternatives": [
+        {
+          "item_code": "22015",
+          "parent_name": "Yellow Capsicum - Natural",
+          "child_name": "450-550 gm",
+          "combined_score": 0.783421052631579
+        },
+        {
+          "item_code": "22012",
+          "parent_name": "Red Capsicum - Natural",
+          "child_name": "ढाई सौ",
+          "combined_score": 0.5143660130718954
+        },
+        {
+          "item_code": "22013",
+          "parent_name": "Red Capsicum - Natural",
+          "child_name": "आधा किलो",
+          "combined_score": 0.4433333333333333
+        },
+        {
+          "item_code": "SUDH1731312056",
+          "parent_name": "Yellow Whole Moong (Desi) - Natural",
+          "child_name": "आधा किलो",
+          "combined_score": 0.3288095238095238
+        }
+      ]
+    },
+    {
+      "farmer_product": {
+        "name": "Lettuce Green",
+        "category": "Salads",
+        "sale_price": 45.0,
+        "mrp": 45.0,
+        "delivered_qty": 2.0,
+        "unit": "Bundle"
+      },
+      "status": "unmatched",
+      "match_quality": "poor",
+      "matched_product": {
+        "item_code": "SUDH1770819967",
+        "parent_name": "Manikchaman Green Grapes - Natural.",
+        "child_name": "दो किलो",
+        "category": "Not Used",
+        "sub_category": "Not Used",
+        "scores": {
+          "jaccard": 0.25,
+          "sequence": 0.3783783783783784,
+          "substring": false,
+          "category_bonus": 0.0,
+          "combined": 0.4360067567567567
+        }
+      },
+      "alternatives": [
+        {
+          "item_code": "SUDH1771401345",
+          "parent_name": "Manikchaman Green Grapes - Natural",
+          "child_name": "दो किलो",
+          "combined_score": 0.4360067567567567
+        },
+        {
+          "item_code": "SUDH1734089790",
+          "parent_name": "Chana Green Leaf/Saag - Natural.",
+          "child_name": "",
+          "combined_score": 0.43563009049773754
+        },
+        {
+          "item_code": "SUDH1708860041819",
+          "parent_name": "Thompson Green Grapes - Natural",
+          "child_name": "एक किलो",
+          "combined_score": 0.42378453453453446
+        },
+        {
+          "item_code": "SUDH1770710388353",
+          "parent_name": "Sonaka Green Grapes",
+          "child_name": "आधा किलो",
+          "combined_score": 0.41952472527472523
+        }
+      ]
+    },
+    {
+      "farmer_product": {
+        "name": "Mint Leaves",
+        "category": "Leafy Vegetables",
+        "sale_price": 35.0,
+        "mrp": 35.0,
+        "delivered_qty": 2.0,
+        "unit": "Bundle"
+      },
+      "status": "unmatched",
+      "match_quality": "poor",
+      "matched_product": {
+        "item_code": "SUDH1639393931484",
+        "parent_name": "Tender Coriander Leaves - Natural",
+        "child_name": "",
+        "category": "Not Used",
+        "sub_category": "Not Used",
+        "scores": {
+          "jaccard": 0.25,
+          "sequence": 0.5294117647058824,
+          "substring": false,
+          "category_bonus": 0.0,
+          "combined": 0.4695708556149732
+        }
+      },
+      "alternatives": [
+        {
+          "item_code": "SUDH1687522905195",
+          "parent_name": "Drumsticks Leaves (Moringa) - Natural",
+          "child_name": "1",
+          "combined_score": 0.46463461538461537
+        },
+        {
+          "item_code": "SUDH1756216433421",
+          "parent_name": "Mango Leaves (Puja) (OFFER 1 rs)",
+          "child_name": "",
+          "combined_score": 0.45327714932126695
+        },
+        {
+          "item_code": "SUDH1715917796004",
+          "parent_name": "Rosemary/Gulmehendi Leaves - Natural .",
+          "child_name": "",
+          "combined_score": 0.4532574557315936
+        },
+        {
+          "item_code": "SUDH1720848680973",
+          "parent_name": "Fresh Mehandi Leaves / Henna / Heena",
+          "child_name": "सौ ग्राम",
+          "combined_score": 0.448222972972973
+        }
+      ]
+    },
+    {
+      "farmer_product": {
+        "name": "Raw Banana",
+        "category": "Vegetables",
+        "sale_price": 21.0,
+        "mrp": 25.0,
+        "delivered_qty": 4.0,
+        "unit": "Piece"
+      },
+      "status": "matched",
+      "match_quality": "good",
+      "matched_product": {
+        "item_code": "22020",
+        "parent_name": "Raw Banana (For Curry) - Natural",
+        "child_name": "एक",
+        "category": "Veggies & Fruits",
+        "sub_category": "Vegetables",
+        "scores": {
+          "jaccard": 0.5,
+          "sequence": 0.6896551724137931,
+          "substring": true,
+          "category_bonus": 0.05,
+          "combined": 0.7840732758620691
+        }
+      },
+      "alternatives": [
+        {
+          "item_code": "SUDH1721033000560",
+          "parent_name": "Nendran Banana - Natural",
+          "child_name": "आधा किलो",
+          "combined_score": 0.49924999999999997
+        },
+        {
+          "item_code": "22005",
+          "parent_name": "Banana Flower",
+          "child_name": "",
+          "combined_score": 0.4764453933747412
+        },
+        {
+          "item_code": "22006",
+          "parent_name": "Karpooravalli Banana - Natural",
+          "child_name": "आधा किलो",
+          "combined_score": 0.46515909090909086
+        },
+        {
+          "item_code": "SUDH1699772322",
+          "parent_name": "Karpooravalli Banana Stem",
+          "child_name": "",
+          "combined_score": 0.4576428571428571
+        }
+      ]
+    },
+    {
+      "farmer_product": {
+        "name": "Papaya",
+        "category": "Fruits",
+        "sale_price": 55.0,
+        "mrp": 55.0,
+        "delivered_qty": 5.0,
+        "unit": "kg"
+      },
+      "status": "matched",
+      "match_quality": "good",
+      "matched_product": {
+        "item_code": "22016",
+        "parent_name": "Papaya",
+        "child_name": "950 - 1050 gm",
+        "category": "Veggies & Fruits",
+        "sub_category": "Fruits",
+        "scores": {
+          "jaccard": 0.3333333333333333,
+          "sequence": 0.5714285714285714,
+          "substring": true,
+          "category_bonus": 0.1,
+          "combined": 0.7673809523809524
+        }
+      },
+      "alternatives": [
+        {
+          "item_code": "22004",
+          "parent_name": "Palak / Spinach - Natural",
+          "child_name": "-",
+          "combined_score": 0.3621578947368421
+        },
+        {
+          "item_code": "22008",
+          "parent_name": "Guava - Safeda (Prayagraj/Allahabad) - Natural",
+          "child_name": "एक  किलो",
+          "combined_score": 0.3480918220946916
+        },
+        {
+          "item_code": "SUDH1643290644455",
+          "parent_name": "Papad - Traditionally Made (From Bihar)",
+          "child_name": "",
+          "combined_score": 0.3401818181818182
+        },
+        {
+          "item_code": "SUDH1715176139900",
+          "parent_name": "Payari Mango - Natural (From Devgad) d",
+          "child_name": "",
+          "combined_score": 0.3236842105263158
+        }
+      ]
+    },
+    {
+      "farmer_product": {
+        "name": "Beetroot Ooty",
+        "category": "Vegetables",
+        "sale_price": 59.0,
+        "mrp": 60.0,
+        "delivered_qty": 1.5,
+        "unit": "kg"
+      },
+      "status": "unmatched",
+      "match_quality": "poor",
+      "matched_product": {
+        "item_code": "SUDH1763186708949",
+        "parent_name": "Kanji Traditional Drink (Beetroot) - Natural (25 rs refund on glass jar return)",
+        "child_name": "ढाई सौ",
+        "category": "Ready to Eat",
+        "sub_category": "Drinks",
+        "scores": {
+          "jaccard": 0.2,
+          "sequence": 0.5,
+          "substring": false,
+          "category_bonus": 0.0,
+          "combined": 0.46425
+        }
+      },
+      "alternatives": [
+        {
+          "item_code": "SUDH1698848036019",
+          "parent_name": "Snack Cucumber - Natural (From Ooty)",
+          "child_name": "आधा किलो",
+          "combined_score": 0.43782142857142853
+        },
+        {
+          "item_code": "SUDH1698848054585",
+          "parent_name": "Snack Cucumber - Natural (From Ooty)",
+          "child_name": "एक किलो",
+          "combined_score": 0.43782142857142853
+        },
+        {
+          "item_code": "SUDH1764337851",
+          "parent_name": "Subscribe Kanji Traditional Drink (Beetroot) - Natural (25 rs refund on glass jar return)",
+          "child_name": "ढाई सौ",
+          "combined_score": 0.42877898550724636
+        },
+        {
+          "item_code": "22019",
+          "parent_name": "Elephant Foot Yam - Natural",
+          "child_name": "650-750gm",
+          "combined_score": 0.2941315136476427
+        }
+      ]
+    },
+    {
+      "farmer_product": {
+        "name": "Rose Apple",
+        "category": "Fruits",
+        "sale_price": 45.0,
+        "mrp": 50.0,
+        "delivered_qty": 2.0,
+        "unit": "kg"
+      },
+      "status": "ambiguous",
+      "match_quality": "good",
+      "matched_product": {
+        "item_code": "22000",
+        "parent_name": "Rose Apple/Panneer - Natural",
+        "child_name": "आधा किलो",
+        "category": "Veggies & Fruits",
+        "sub_category": "Fruits",
+        "scores": {
+          "jaccard": 0.5,
+          "sequence": 0.6451612903225806,
+          "substring": true,
+          "category_bonus": 0.1,
+          "combined": 0.8328268251273345
+        }
+      },
+      "alternatives": [
+        {
+          "item_code": "22001",
+          "parent_name": "Rose Apple/Panneer - Natural",
+          "child_name": "एक किलो",
+          "combined_score": 0.8328268251273345
+        },
+        {
+          "item_code": "22003",
+          "parent_name": "Water Apple - Natural",
+          "child_name": "Red",
+          "combined_score": 0.5861911764705883
+        },
+        {
+          "item_code": "SUDH1761831140340",
+          "parent_name": "Golden Delicious Apple",
+          "child_name": "आधा किलो",
+          "combined_score": 0.44243681318681316
+        },
+        {
+          "item_code": "SUDH1761831197766",
+          "parent_name": "Golden Delicious Apple",
+          "child_name": "एक किलो",
+          "combined_score": 0.44243681318681316
+        }
+      ]
+    }
+  ],
+  "updates": [
+    {
+      "item_code": "22004",
+      "timestamp": "2026-12-06T18:11:08.911757",
+      "changes": {
+        "stock": {
+          "from": 1260,
+          "to": 1305
+        }
+      }
+    },
+    {
+      "item_code": "22014",
+      "timestamp": "2026-12-06T18:11:08.911757",
+      "changes": {
+        "stock": {
+          "from": 12000,
+          "to": 14000
+        }
+      }
+    },
+    {
+      "item_code": "22020",
+      "timestamp": "2026-12-06T18:11:08.911757",
+      "changes": {
+        "stock": {
+          "from": 25,
+          "to": 29
+        }
+      }
+    }
+  ]
+}
